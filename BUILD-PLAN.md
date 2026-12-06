@@ -40,4 +40,4 @@ REJECTED (not 6 Dec anywhere): China Fujian tunnel fire (4 Dec); Trump 300% tari
 - Pillow import at runtime = REJECTED (4 Dec). Stdlib-only copy pattern only.
 - README must use the 3 live make.fun badges (badge + rank + reward .svg) — img.shields.io = 422 repo_readme.
 - README lists the SAME 6 stories + source URLs as the image (mock-judge caught stale README 4 Dec).
-- Repo created after open (done 08:30 WIB). Build recorded live by kit `record` before any code is written.
+- Repo created after open (done 08:30 WIB). Build in-session from 08:28 WIB; kit `record` REFUSED this bounty (HTTP 400 — bundle-upload transcripts, not live recording, same as 5 Dec build), so transcripts go in as a bundle, not a recording.
