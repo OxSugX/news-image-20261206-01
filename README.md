@@ -16,7 +16,9 @@ headline and the same source.
 1. **Army executes Fort Hood gunman by firing squad** — The Army executes Nidal
    Hasan at Fort Hood, Texas — the first U.S. military execution since 1961,
    and the first by firing squad since World War II.
-   Source: [CNN](https://www.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling?cid=external-feeds_iluminar_meta)
+   Sources: [CNN](https://www.cnn.com/2026/12/05/us/fort-hood-shooter-nidal-hasan-execution-ruling?cid=external-feeds_iluminar_meta),
+   [The Wall Street Journal](https://www.wsj.com/us-news/fort-hood-shooter-executed-by-military-firing-squad-f761fc2a),
+   U.S. Army statement
 2. **MI6 chief puts Russian dead in Ukraine past 600,000** — Metreweli puts
    Russian troops killed above 600,000; casualties past 1.6 million.
    Source: [CNN](https://www.cnn.com/2026/12/05/europe/russia-ukraine-mi6-ai-intl)

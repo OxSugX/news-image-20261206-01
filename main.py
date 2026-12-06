@@ -25,7 +25,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, "entry.png")
-EXPECTED_SHA256 = "c6a5ded8f995f856e54afb56e53408e81a421c2d8018cd7dc3cc2c3f56aed79a"
+EXPECTED_SHA256 = "4e0392b72b3e31bfef1a7bb55424b99dd714260b34fae5e8599e179a701b563d"
 
 
 def main() -> int:
