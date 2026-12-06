@@ -34,6 +34,13 @@ def main() -> int:
     # The entry ships its image in the repository; no input files are read.
     _ = input_dir
 
+    if not os.path.isfile(SRC):
+        print(
+            "error: entry.png not found next to main.py: %s" % SRC,
+            file=sys.stderr,
+        )
+        return 1
+
     created = False
     if not os.path.isdir(out_dir):
         os.makedirs(out_dir, exist_ok=True)
